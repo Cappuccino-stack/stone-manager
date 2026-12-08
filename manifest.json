@@ -3,7 +3,7 @@
   "short_name": "پلاک سنگ",
   "lang": "fa",
   "dir": "rtl",
-  "start_url": "./stone-manager.html",
+  "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "background_color": "#EDEFEC",
